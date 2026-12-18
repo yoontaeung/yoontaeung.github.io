@@ -47,11 +47,11 @@ redirect_from:
   <h2 class="section-heading" id="pub-heading">Publications</h2>
   <ol class="publications">
     <li class="paper">
-      <time class="paper-year" datetime="2026">2026</time>
+      <time class="paper-year" datetime="2027">2027</time>
       <div>
         <h3 class="paper-title">Bits Under ZK-LLM: Evaluating Zero-Knowledge-Friendly Quantization for Verifiable Private LLM Inference</h3>
         <p class="authors"><strong>Taeung Yoon</strong>, Yupeng Zhang, Xiaojing Liao</p>
-        <p class="paper-venue">Preprint · Under review</p>
+        <p class="paper-venue">International Conference on Learning Representations (ICLR) 2027 · To appear</p>
         <p class="paper-description">A systematic study of how quantization precision affects LLM utility and the cost of zero-knowledge proofs.</p>
         <p class="paper-links"><a href="https://arxiv.org/abs/2609.36437">paper</a></p>
       </div>
@@ -64,6 +64,7 @@ redirect_from:
         <p class="paper-venue">Cyber Security Experimentation and Test Workshop (CSET) 2026 · To appear</p>
         <p class="paper-note">Acceptance rate: 37%</p>
         <p class="paper-description">3pViNE uses zero-knowledge proofs to verify valid virtual network embeddings across multiple domains without revealing providers’ private network topologies.</p>
+        <p class="paper-links"><a href="https://www.isi.edu/proxy-sphere/about/news/sphere-research-and-leadership-featured-at-acsac-2026/">SPHERE news</a></p>
       </div>
     </li>
     <li class="paper">
@@ -94,11 +95,12 @@ redirect_from:
   <h2 class="section-heading" id="news-heading">News</h2>
   <div>
     <ul class="news">
+      <li><time datetime="2026-12">Dec 2026</time><span>Our paper “Bits Under ZK-LLM: Evaluating Zero-Knowledge-Friendly Quantization for Verifiable Private LLM Inference” was accepted to ICLR 2027!</span></li>
       <li><time datetime="2026-10">Oct 2026</time><span>Our paper “Privacy-Preserving Distributed Virtual Network Embedding” was accepted to CSET 2026!</span></li>
       <li><time datetime="2026-10">Oct 2026</time><span>Serving on the Program Committee of CSET 2026.</span></li>
-      <li><time datetime="2026-09">Sep 2026</time><span>Our preprint “Bits Under ZK-LLM: Evaluating Zero-Knowledge-Friendly Quantization for Verifiable Private LLM Inference” is available on <a href="https://arxiv.org/abs/2609.36437">arXiv</a>.</span></li>
     </ul>
     <details><summary>Earlier updates</summary><ul class="news">
+      <li><time datetime="2026-09">Sep 2026</time><span>Our preprint “Bits Under ZK-LLM: Evaluating Zero-Knowledge-Friendly Quantization for Verifiable Private LLM Inference” is available on <a href="https://arxiv.org/abs/2609.36437">arXiv</a>.</span></li>
       <li><time datetime="2026-06">Jun 2026</time><span>Joined the SPHERE project at USC-ISI as a research intern.</span></li>
       <li><time datetime="2025-08">Aug 2025</time><span>Started my Ph.D. at the <a href="https://siebelschool.illinois.edu/">University of Illinois Urbana-Champaign</a>.</span></li>
       <li><time datetime="2025-06">Jun 2025</time><span>Started a research internship at the <a href="https://www.mpi-sp.org/">Max Planck Institute for Security and Privacy</a> in Bochum, Germany.</span></li>
