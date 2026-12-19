@@ -43,54 +43,6 @@ redirect_from:
     </ul>
   </div>
 </section>
-<section class="section" id="publications" aria-labelledby="pub-heading">
-  <h2 class="section-heading" id="pub-heading">Publications</h2>
-  <ol class="publications">
-    <li class="paper">
-      <time class="paper-year" datetime="2027">2027</time>
-      <div>
-        <h3 class="paper-title">Bits Under ZK-LLM: Evaluating Zero-Knowledge-Friendly Quantization for Verifiable Private LLM Inference</h3>
-        <p class="authors"><strong>Taeung Yoon</strong>, Yupeng Zhang, Xiaojing Liao</p>
-        <p class="paper-venue">International Conference on Learning Representations (ICLR) 2027 · To appear</p>
-        <p class="paper-description">A systematic study of how quantization precision affects LLM utility and the cost of zero-knowledge proofs.</p>
-        <p class="paper-links"><a href="https://arxiv.org/abs/2609.36437">paper</a></p>
-      </div>
-    </li>
-    <li class="paper">
-      <time class="paper-year" datetime="2026">2026</time>
-      <div>
-        <h3 class="paper-title">Privacy-Preserving Distributed Virtual Network Embedding</h3>
-        <p class="authors"><strong>Taeung Yoon</strong>, Lincoln Thurlow</p>
-        <p class="paper-venue">Cyber Security Experimentation and Test Workshop (CSET) 2026 · To appear</p>
-        <p class="paper-note">Acceptance rate: 37%</p>
-        <p class="paper-description">3pViNE uses zero-knowledge proofs to verify valid virtual network embeddings across multiple domains without revealing providers’ private network topologies.</p>
-        <p class="paper-links"><a href="https://www.isi.edu/proxy-sphere/about/news/sphere-research-and-leadership-featured-at-acsac-2026/">SPHERE news</a></p>
-      </div>
-    </li>
-    <li class="paper">
-      <time class="paper-year" datetime="2025">2025</time>
-      <div>
-        <h3 class="paper-title">On Frontrunning Risks in Batch-Order Fair Systems for Blockchains</h3>
-        <p class="authors">Eunchan Park*, <strong>Taeung Yoon*</strong>, Hocheol Nam, Deepak Maram, Min Suk Kang</p>
-        <p class="paper-venue">ACM Conference on Computer and Communications Security (CCS) · October 2025</p>
-        <p class="paper-note">* Equal contribution · Acceptance rate: 13.9%</p>
-        <p class="paper-description">The Ambush attack exposes frontrunning risks in batch-order fair systems; delayed gossiping helps mitigate these risks while preserving throughput.</p>
-        <p class="paper-links"><a href="https://dl.acm.org/doi/10.1145/3719027.3744879">paper</a></p>
-      </div>
-    </li>
-    <li class="paper">
-      <time class="paper-year" datetime="2023">2023</time>
-      <div>
-        <h3 class="paper-title">Partitioning Ethereum without Eclipsing It</h3>
-        <p class="authors">Hwanjo Heo, Seungwon Woo, <strong>Taeung Yoon</strong>, Min Suk Kang, Seungwon Shin</p>
-        <p class="paper-venue">Network and Distributed System Security Symposium (NDSS) · February 2023</p>
-        <p class="paper-note">Acceptance rate: 16.4%</p>
-        <p class="paper-description">Gethlighting partitions Ethereum nodes without controlling every peer connection; the work also develops countermeasures.</p>
-        <p class="paper-links"><a href="https://www.ndss-symposium.org/ndss-paper/partitioning-ethereum-without-eclipsing-it/">paper</a></p>
-      </div>
-    </li>
-  </ol>
-</section>
 <section class="section" id="news" aria-labelledby="news-heading">
   <h2 class="section-heading" id="news-heading">News</h2>
   <div>
@@ -106,25 +58,6 @@ redirect_from:
       <li><time datetime="2025-06">Jun 2025</time><span>Started a research internship at the <a href="https://www.mpi-sp.org/">Max Planck Institute for Security and Privacy</a> in Bochum, Germany.</span></li>
       <li><time datetime="2025-05">May 2025</time><span>“On Frontrunning Risks in Batch-Order Fair Systems for Blockchains” was accepted to <a href="https://www.sigsac.org/ccs/CCS2025/">ACM CCS 2025</a>.</span></li>
     </ul></details>
-  </div>
-</section>
-<section class="section" aria-labelledby="service-heading">
-  <h2 class="section-heading" id="service-heading">Service &amp; awards</h2>
-  <div class="records">
-    <div class="record"><div><p>Program Committee</p><p class="organization">Cyber Security Experimentation and Test (CSET)</p></div><span class="date">2026</span></div>
-    <div class="record"><div><p>Undergraduate Research Apprenticeship Program Mentor</p><p class="organization">University of Illinois Urbana-Champaign</p></div><span class="date">2026–2027</span></div>
-    <div class="record"><div><p>CS Graduate Ambassador</p><p class="organization">University of Illinois Urbana-Champaign</p></div><span class="date">Mar 2026</span></div>
-    <div class="record"><div><p>Artifact Evaluation Committee</p><p class="organization">USENIX Security 2026 · NDSS 2027</p></div><span class="date">2026</span></div>
-    <div class="record"><div><p>Travel Grant ($1,000)</p><p class="organization">ACM CCS</p></div><span class="date">Oct 2025</span></div>
-    <div class="record"><div><p>2nd Place, Near Horizon AI Hackathon ($4,000)</p><p class="organization">Near protocol</p></div><span class="date">Sep 2024</span></div>
-  </div>
-</section>
-<section class="section" aria-labelledby="teaching-heading">
-  <h2 class="section-heading" id="teaching-heading">Teaching</h2>
-  <div class="records">
-    <div class="record"><div><p>Advanced Topics in Security, Privacy, and Machine Learning</p><p class="organization">Teaching Assistant · UIUC</p></div><span class="date">Fall 2026</span></div>
-    <div class="record"><div><p>Introduction to Computer Networks</p><p class="organization">Teaching Assistant · KAIST</p></div><span class="date">Fall 2024</span></div>
-    <div class="record"><div><p>Introduction to Information Security</p><p class="organization">Teaching Assistant · KAIST</p></div><span class="date">Spring 2024</span></div>
   </div>
 </section>
 

@@ -92,12 +92,13 @@ details[open] summary { margin-bottom: 13px; }
 .site-footer p { margin: 0; }
 .site-footer a { text-decoration: none; overflow-wrap: anywhere; }
 
-.page-intro { padding: 56px 0 24px; }
-.prose { max-width: 680px; padding-bottom: 60px; font-size: 16px; line-height: 1.75; }
+.page-intro { padding: 56px 0 28px; }
+.prose { max-width: 712px; padding-bottom: 60px; }
+.prose > p { font-size: 16px; line-height: 1.75; }
 .prose > p:first-child { margin-top: 0; }
-.prose h2 { font-size: 21px; font-weight: 700; margin: 37px 0 19px; }
-.prose ul { padding-left: 20px; }
-.prose li { padding-left: 4px; margin-bottom: 19px; }
+.prose > h2 { font-size: 21px; font-weight: 700; margin: 37px 0 19px; }
+.prose > ul { padding-left: 20px; font-size: 16px; line-height: 1.75; }
+.prose > ul > li { padding-left: 4px; margin-bottom: 19px; }
 
 @media (max-width: 1000px) {
   .site-wrap { width: calc(100% - 64px); }
@@ -106,6 +107,7 @@ details[open] summary { margin-bottom: 13px; }
 @media (max-width: 760px) {
   .site-wrap { width: calc(100% - 40px); max-width: 560px; }
   .site-header { padding-top: 23px; }
+  .interior .site-header { flex-wrap: wrap; gap: 12px 24px; }
   .site-nav { gap: 22px; font-size: 13px; }
   .home-content { display: block; padding-top: 35px; }
   .profile { padding-bottom: 32px; }

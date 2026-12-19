@@ -8,7 +8,9 @@ Jekyll로 빌드하고 GitHub Pages에서 배포합니다.
 
 | 파일 | 역할 |
 | --- | --- |
-| [`_pages/about.md`](_pages/about.md) | 현재 홈페이지 전체 내용: bio, 연구 관심사, 논문, 뉴스, 서비스, 강의 |
+| [`_pages/about.md`](_pages/about.md) | 홈페이지 내용: bio, 연구 관심사, 뉴스 |
+| [`_pages/publications.md`](_pages/publications.md) | 논문 목록 (`/publications/`) |
+| [`_pages/service.md`](_pages/service.md) | 서비스·수상 및 강의 (`/service/`) |
 | [`_layouts/researcher.html`](_layouts/researcher.html) | 페이지 구조, 메뉴, footer |
 | [`assets/css/researcher.css`](assets/css/researcher.css) | 글꼴, 여백, 색상, 모바일 배치 |
 | [`_config.yml`](_config.yml) | 이름, 이메일, Scholar·GitHub 링크, 대표 사진, 사이트 설정 |

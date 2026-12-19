@@ -18,14 +18,15 @@
           <a class="wordmark" href="{{ '/' | relative_url }}">{{ site.author.name }}</a>
         {% endunless %}
         <nav class="site-nav" aria-label="Main navigation">
-          <a href="{{ '/' | relative_url }}#publications">Publications</a>
-          <a href="{{ '/' | relative_url }}#news">News</a>
+          <a href="{{ '/' | relative_url }}"{% if page.url == '/' %} aria-current="page"{% endif %}>About</a>
+          <a href="{{ '/publications/' | relative_url }}"{% if page.url == '/publications/' %} aria-current="page"{% endif %}>Publications</a>
+          <a href="{{ '/service/' | relative_url }}"{% if page.url == '/service/' %} aria-current="page"{% endif %}>Service &amp; Teaching</a>
         </nav>
       </header>
       <main id="main-content">
         {% unless page.profile_home %}
           <header class="page-intro">
-            <h1>{{ page.title }}</h1>
+            <h1>{{ page.title | escape }}</h1>
           </header>
         {% endunless %}
         <div class="{% if page.profile_home %}home-content{% else %}prose{% endif %}">
