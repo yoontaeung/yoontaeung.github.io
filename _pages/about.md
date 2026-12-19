@@ -4,35 +4,20 @@ permalink: /
 title: "About me"
 excerpt: "Taeung Yoon studies AI transparency and accountability through verifiable systems, training-data auditing, and LLM evaluation. Computer Science Ph.D. student at UIUC."
 profile_home: true
+pronunciation: "Teh-oong"
+role: "Ph.D. student, Computer Science"
+affiliation: "University of Illinois Urbana-Champaign"
 author_profile: false
 redirect_from:
   - /about/
   - /about.html
 ---
 
-<aside class="profile" id="about" aria-labelledby="name">
-  <div class="profile-heading">
-    <h1 id="name">{{ site.author.name }}</h1>
-    <p class="pronunciation">Pronounced “Teh-oong”</p>
-    <figure class="portrait">
-      <img src="{{ site.author.avatar | prepend: '/images/' | relative_url }}" alt="{{ site.author.name }}" width="440" height="550">
-    </figure>
-    <p class="role">Ph.D. student, Computer Science</p>
-    <p class="affiliation">University of Illinois Urbana-Champaign</p>
-  </div>
-  <div class="contact" aria-label="Contact and profiles">
-    <a href="mailto:{{ site.author.email }}">Email</a>
-    <a href="{{ site.author.googlescholar }}">Scholar</a>
-    <a href="https://github.com/{{ site.author.github }}">GitHub</a>
-  </div>
-</aside>
-
-<div class="research-content">
 <section class="introduction" aria-label="About and research">
   <div class="bio">
-    <p>I'm a second-year Ph.D. student at the University of Illinois <span class="institution-tail">Urbana-Champaign<img class="institution-logo" src="{{ '/images/institutions/illinois.svg' | relative_url }}" alt="" aria-hidden="true" width="13" height="18"></span>, advised by <a href="https://www.xiaojingliao.com/">Xiaojing Liao</a>.</p>
-    <p>My research focuses on making AI models more <i>transparent</i> and <i>accountable</i>. I'm interested in how we can verify what data models were trained on, what computations they actually perform, and what they are capable of doing. To address these questions, I bring together systems security, cryptography, and empirical measurement.</p>
-    <p>Previously, I received my M.S. in Computer Science from <span class="institution-tail">KAIST<img class="institution-logo" src="{{ '/images/institutions/kaist.png' | relative_url }}" alt="" aria-hidden="true" width="18" height="18"></span>, where I worked on blockchain security with <a href="https://netsp.kaist.ac.kr/">Min Suk Kang</a> in the Network Security and Privacy Lab. I received my B.S. in Computer Science from <span class="institution-tail">Yonsei University<img class="institution-logo" src="{{ '/images/institutions/yonsei.png' | relative_url }}" alt="" aria-hidden="true" width="23" height="18"></span>.</p>
+    <p>I'm a second-year Ph.D. student at the University of Illinois Urbana-Champaign, advised by <a href="https://www.xiaojingliao.com/">Xiaojing Liao</a>. My research focuses on making AI models more <i>transparent</i> and <i>accountable</i>.</p>
+    <p>I'm interested in how we can verify what data models were trained on, what computations they actually perform, and what they are capable of doing. To address these questions, I bring together systems security, cryptography, and empirical measurement.</p>
+    <p>Previously, I received my M.S. in Computer Science from KAIST, where I worked on blockchain security with <a href="https://netsp.kaist.ac.kr/">Min Suk Kang</a> in the Network Security and Privacy Lab. I received my B.S. in Computer Science from Yonsei University.</p>
   </div>
   <div class="research-interests" aria-labelledby="interests-heading">
     <h2 id="interests-heading">Research interests</h2>
@@ -60,8 +45,6 @@ redirect_from:
     </ul></details>
   </div>
 </section>
-
-</div>
 
 <!-- Current Projects
 ------

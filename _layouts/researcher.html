@@ -14,9 +14,24 @@
     <a class="skip-link" href="#main-content">Skip to content</a>
     <div class="site-wrap">
       <header class="site-header">
-        {% unless page.profile_home %}
+        {% if page.profile_home %}
+          <img class="portrait" src="{{ site.author.avatar | prepend: '/images/' | relative_url }}" alt="{{ site.author.name }}" width="160" height="160">
+          <div class="profile" id="about">
+            <div class="profile-heading">
+              <h1 id="name">{{ site.author.name }}</h1>
+              <p class="pronunciation">Pronounced “{{ page.pronunciation }}”</p>
+            </div>
+            <p class="role">{{ page.role }}</p>
+            <p class="affiliation">{{ page.affiliation }}</p>
+            <div class="contact">
+              <a href="mailto:{{ site.author.email }}">Email</a>
+              <a href="{{ site.author.googlescholar | escape }}">Scholar</a>
+              <a href="https://github.com/{{ site.author.github }}">GitHub</a>
+            </div>
+          </div>
+        {% else %}
           <a class="wordmark" href="{{ '/' | relative_url }}">{{ site.author.name }}</a>
-        {% endunless %}
+        {% endif %}
         <nav class="site-nav" aria-label="Main navigation">
           <a href="{{ '/' | relative_url }}"{% if page.url == '/' %} aria-current="page"{% endif %}>About</a>
           <a href="{{ '/publications/' | relative_url }}"{% if page.url == '/publications/' %} aria-current="page"{% endif %}>Publications</a>
