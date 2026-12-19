@@ -21,7 +21,7 @@ author_profile: false
 <section class="section" aria-labelledby="teaching-heading">
   <h2 class="section-heading" id="teaching-heading">Teaching</h2>
   <div class="records">
-    <div class="record"><div><p>Advanced Topics in Security, Privacy, and Machine Learning</p><p class="organization">Teaching Assistant · UIUC</p></div><span class="date">Fall 2026</span></div>
+    <div class="record"><div><p><a href="https://www.xiaojingliao.com/cs562-fall-2026.html">Advanced Topics in Security, Privacy, and Machine Learning</a></p><p class="organization">Teaching Assistant · UIUC</p></div><span class="date">Fall 2026</span></div>
     <div class="record"><div><p>Introduction to Computer Networks</p><p class="organization">Teaching Assistant · KAIST</p></div><span class="date">Fall 2024</span></div>
     <div class="record"><div><p>Introduction to Information Security</p><p class="organization">Teaching Assistant · KAIST</p></div><span class="date">Spring 2024</span></div>
   </div>

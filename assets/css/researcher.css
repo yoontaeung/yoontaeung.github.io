@@ -4,7 +4,12 @@
   --text: #171717;
   --muted: #666;
   --rule: #e5e5e5;
-  --accent: #2b507f;
+  --accent: #c84113;
+  --dark-orange: #96300e;
+}
+
+@media (prefers-contrast: more) {
+  :root { --accent: var(--dark-orange); }
 }
 
 * { box-sizing: border-box; }
@@ -19,10 +24,10 @@ body {
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
 }
-::selection { background: #dce8f5; }
-a { color: inherit; text-underline-offset: 3px; text-decoration-thickness: 1px; }
-a:hover { color: var(--accent); }
-:focus-visible { outline: 2px solid var(--accent); outline-offset: 5px; }
+::selection { background: #dce8f5; color: var(--text); }
+a { color: var(--accent); text-underline-offset: 3px; text-decoration-thickness: 1px; }
+a:hover, a:focus-visible { color: var(--dark-orange); }
+:focus-visible { outline: 2px solid var(--dark-orange); outline-offset: 5px; }
 img { display: block; max-width: 100%; }
 .skip-link { position: absolute; top: -100px; left: 20px; padding: 12px 18px; background: var(--text); color: white; z-index: 5; }
 .skip-link:focus { top: 12px; color: white; }
@@ -30,8 +35,8 @@ img { display: block; max-width: 100%; }
 .site-header { display: flex; align-items: baseline; justify-content: space-between; gap: 24px; padding: 32px 0 0; }
 .wordmark { font-size: 18px; font-weight: 700; letter-spacing: -.02em; text-decoration: none; }
 .site-nav { display: flex; flex-wrap: wrap; gap: 25px; font-size: 14px; }
-.site-nav a { color: var(--muted); padding-block: 5px; text-decoration: none; }
-.site-nav a:hover, .site-nav a[aria-current="page"] { color: var(--text); text-decoration: underline; }
+.site-nav a { padding-block: 5px; text-decoration: none; }
+.site-nav a:hover, .site-nav a[aria-current="page"] { text-decoration: underline; }
 
 h1 { font-size: 31px; line-height: 1.2; letter-spacing: -.035em; font-weight: 700; margin: 0 0 6px; }
 .section { margin: 0 0 48px; }
@@ -54,9 +59,8 @@ h1 { font-size: 31px; line-height: 1.2; letter-spacing: -.035em; font-weight: 70
 .profile .pronunciation { font-size: 13px; }
 .contact { display: flex; flex-wrap: wrap; gap: 16px; font-size: 15px; margin-top: 11px; }
 .home .site-nav { border-top: 1px solid var(--rule); padding-top: 10px; gap: 21px; }
-.home .site-nav a { color: var(--text); }
 .home-content { padding: 40px 0 46px; }
-.home-content a, .contact a { color: var(--accent); text-decoration: none; }
+.home-content a, .contact a { text-decoration: none; }
 .home-content a:hover, .contact a:hover { text-decoration: underline; }
 .introduction { margin-bottom: 34px; }
 .bio { font-size: 16px; line-height: 1.65; }
